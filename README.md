@@ -1,16 +1,13 @@
-## Hi there 👋
+## AXION Systems
 
-<!--
-**Axion-Systems-Eng/Axion-Systems-Eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent software engineering studio focused on native Android applications, Unity mobile games, and high-reliability desktop utilities.
 
-Here are some ideas to get you started:
+### Core Stack
+- **Mobile:** Kotlin, Jetpack Compose, Android SDK, NDK/C++
+- **Games:** Unity, C#
+- **Systems & Tooling:** Python, TypeScript, Native Windows Tooling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Engineering Standards
+- Clean modular architecture and offline-first reliability
+- Automated static analysis, strict linting, and reproducible builds
+- Privacy-respecting design with zero unnecessary bloat
